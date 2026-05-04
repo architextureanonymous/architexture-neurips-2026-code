@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proposal-space-route"
+version = "0.1.0"
+description = "Texture-aware SAM mask consolidation for RWTD-style binary segmentation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anonymous" }]
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "scikit-learn",
+  "torch"
+]
+
+[project.scripts]
+proposal-space-route-rwtd = "proposal_space_route.cli:main"
+
+[tool.setuptools]
+packages = ["proposal_space_route"]

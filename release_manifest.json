@@ -1,0 +1,38 @@
+{
+  "bundle": "architexture-neurips-2026-code",
+  "excluded_dir_names": [
+    ".git",
+    ".github",
+    ".idea",
+    ".ipynb_checkpoints",
+    ".pytest_cache",
+    "__pycache__",
+    "artifacts",
+    "cache",
+    "controlnet_rwtd_checkpoints",
+    "data",
+    "dtd_selected",
+    "experiments",
+    "outputs",
+    "proof_outputs",
+    "reports"
+  ],
+  "included_byte_count": 602007,
+  "included_file_count": 53,
+  "included_suffixes": [
+    ".cff",
+    ".md",
+    ".py",
+    ".sh",
+    ".toml",
+    ".txt",
+    ".yaml",
+    ".yml"
+  ],
+  "notes": [
+    "The code bundle is a clean subset of the retained proposal-space package.",
+    "Large data, checkpoints, and run outputs are deliberately omitted."
+  ],
+  "output_root": "ArchiTexture_NeurIPS_ED_submission_20260502/code_release",
+  "source_root": "ArchiTexture_NeurIPS_ED_submission_20260502/proposal-space-route"
+}
